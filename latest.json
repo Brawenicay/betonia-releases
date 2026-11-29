@@ -1,4 +1,6 @@
 {
-  "version": "1.8.2",
-  "url": "https://github.com/Brawenicay/betonia-releases/releases/download/v1.8.2/BetoniaSetup-1.8.2.exe"
+  "version": "1.9.0",
+  "url": "https://github.com/Brawenicay/betonia-releases/releases/download/v1.9.0/BetoniaSetup-1.9.0.exe",
+  "sha256": "e9315e6111f064a556ee6e497a8fa675abc21b34165c44c5a4810a280c741807",
+  "signature": "67NHi8j5WIvNEvj0mrcZ11m2CRywuL6nfeM3MTfRsT5tFJJVRvs9Khbc9c2h+GyHChFgVFLM1l7zBALiOhUL5A=="
 }
